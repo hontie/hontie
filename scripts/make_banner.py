@@ -48,7 +48,7 @@ def main() -> None:
     ax.text(
         3.6,
         22.5,
-        "hontie  /  algo r&d",
+        "hontie",
         color=INK,
         fontsize=15.5,
         fontweight="bold",

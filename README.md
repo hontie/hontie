@@ -8,7 +8,7 @@ Every package runs offline on Polars and NumPy, passes strict `mypy`, hits 100% 
 
 | Stage | Repository | PyPI | What it handles |
 | :--- | :--- | :--- | :--- |
-| 01 | [rollstitch](https://github.com/hontie/rollstitch) | [![PyPI](https://img.shields.io/pypi/v/rollstitch.svg)](https://pypi.org/project/rollstitch/) | DST-safe CME Globex/RTH session calendars, causal continuous contract stitching (unadjusted, back-adjusted, ratio-adjusted), and roll-distortion audits. |
+| 01 | [rollstitch](https://github.com/hontie/rollstitch) | [![PyPI](https://img.shields.io/pypi/v/rollstitch.svg?label=pypi)](https://pypi.org/project/rollstitch/) | DST-safe CME Globex/RTH session calendars, causal continuous contract stitching (unadjusted, back-adjusted, ratio-adjusted), and roll-distortion audits. |
 | 02 | [tradesigns](https://github.com/hontie/tradesigns) | [![PyPI](https://img.shields.io/pypi/v/tradesigns.svg)](https://pypi.org/project/tradesigns/) | Trade-sign classification (tick, quote, Lee-Ready, EMO, CLNV, causal BVC) benchmarked against exchange aggressor flags with zero lookahead. |
 | 03 | [clockbars](https://github.com/hontie/clockbars) | [![PyPI](https://img.shields.io/pypi/v/clockbars.svg)](https://pypi.org/project/clockbars/) | Streaming and batch tick, volume, dollar, imbalance, runs, and CUSUM bars with CME session isolation and optional signed order-flow columns. |
 | 04 | [auditbacktest](https://github.com/hontie/auditbacktest) | [![PyPI](https://img.shields.io/pypi/v/auditbacktest.svg)](https://pypi.org/project/auditbacktest/) | Ten-check backtest audit covering future-bar mutation, execution-delay decay, static leakage scan, Deflated Sharpe, CSCV/PBO, CUSUM/e-process decay, ICSS breaks, cost stress, parity, and mutant self-check. |
