@@ -27,7 +27,7 @@ STAGES = [
 
 
 def main() -> None:
-    out = Path(__file__).resolve().parents[1] / "assets" / "stack.png"
+    out = Path(__file__).resolve().parents[1] / "assets" / "pipeline.png"
     out.parent.mkdir(parents=True, exist_ok=True)
 
     fig, ax = plt.subplots(figsize=(13.6, 3.3), dpi=220)
